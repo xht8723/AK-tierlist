@@ -1,5 +1,7 @@
 # Arknights Story Tier List
 
+**[Open the live tier list](https://xht8723.github.io/AK-tierlist/)**
+
 The catalog importer builds the story metadata and card thumbnails for the static tier list. It uses the mainland Chinese game data to decide which entries are available. English titles come from the English client data when there is a matching record.
 
 ## Run the ranking editor
