@@ -1,0 +1,677 @@
+{
+  "layoutVersion": 2,
+  "thumbnails": {
+    "main:main_0": {
+      "file": "26db8724e1854e7bb7c7.webp",
+      "source": "terra-log",
+      "sourceHash": "8cbe0045def476d2c6ab1c629dc4377b0a90c6a945d5a294f6e1854fc2bef725",
+      "url": "https://terra-log.org/images/chapters/main_0.webp",
+      "page": "https://terra-log.org/ja/chapters/main_0"
+    },
+    "main:main_1": {
+      "file": "18924425d01a36fc2142.webp",
+      "source": "terra-log",
+      "sourceHash": "7f6bddcd4f25ca7d0dd0fa84a88ef2ac9a694cf2b6d658671f38c439ad6488e0",
+      "url": "https://terra-log.org/images/chapters/main_1.webp",
+      "page": "https://terra-log.org/ja/chapters/main_1"
+    },
+    "main:main_2": {
+      "file": "4ff27891a1d3e20c88f0.webp",
+      "source": "terra-log",
+      "sourceHash": "ad0cec746c307535eb5a68088e281e54ab4b1897557a50548486136dc885831a",
+      "url": "https://terra-log.org/images/chapters/main_2.webp",
+      "page": "https://terra-log.org/ja/chapters/main_2"
+    },
+    "main:main_3": {
+      "file": "64115270da312f66d90d.webp",
+      "source": "terra-log",
+      "sourceHash": "ee19c6aa249d10b5d7ce54f0ecf50e09bc31304eb9c4c5b1cbcf48d4ccab8521",
+      "url": "https://terra-log.org/images/chapters/main_3.webp",
+      "page": "https://terra-log.org/ja/chapters/main_3"
+    },
+    "main:main_4": {
+      "file": "90dea466123c3bfc740f.webp",
+      "source": "terra-log",
+      "sourceHash": "0f62d7be6dce3eeba48aababdf4a295a1251af4ba3c9b540f11c291ef2ebb447",
+      "url": "https://terra-log.org/images/chapters/main_4.webp",
+      "page": "https://terra-log.org/ja/chapters/main_4"
+    },
+    "main:main_5": {
+      "file": "3c545566077d889b1f3d.webp",
+      "source": "terra-log",
+      "sourceHash": "0f20cbae02c8ac67f5188ab2a300176a07bd37f7cb1c273beaf97e00d1164a8b",
+      "url": "https://terra-log.org/images/chapters/main_5.webp",
+      "page": "https://terra-log.org/ja/chapters/main_5"
+    },
+    "main:main_6": {
+      "file": "9a5d05d8e67ca91c828b.webp",
+      "source": "terra-log",
+      "sourceHash": "124abe8c9d8ff5756ba1abffbcd359ecfd6217a75aaea3c441649bc98b2a3ef6",
+      "url": "https://terra-log.org/images/chapters/main_6.webp",
+      "page": "https://terra-log.org/ja/chapters/main_6"
+    },
+    "main:main_7": {
+      "file": "c2e4785afb1f617a25dd.webp",
+      "source": "terra-log",
+      "sourceHash": "931be257221d014f8ee9fdb8dc8556bf2b953ce50f6e02b6b072c6b448b17e34",
+      "url": "https://terra-log.org/images/chapters/main_7.webp",
+      "page": "https://terra-log.org/ja/chapters/main_7"
+    },
+    "main:main_8": {
+      "file": "d7857a33ac87238bc0bd.webp",
+      "source": "terra-log",
+      "sourceHash": "f4d9d84537676bbc03ce0c9a6b9b0f9005de22d6a5d979f1eaea2a4e0cafee52",
+      "url": "https://terra-log.org/images/chapters/main_8.webp",
+      "page": "https://terra-log.org/ja/chapters/main_8"
+    },
+    "main:main_9": {
+      "file": "411db96c25626079121d.webp",
+      "source": "terra-log",
+      "sourceHash": "8a353f893cf9b13cfa21ba0fd809832c24e1103fbf7ab49aa57a0afd21584ac7",
+      "url": "https://terra-log.org/images/chapters/main_9.webp",
+      "page": "https://terra-log.org/ja/chapters/main_9"
+    },
+    "main:main_10": {
+      "file": "f30069637c4b4ec1b116.webp",
+      "source": "terra-log",
+      "sourceHash": "2113a018ae84ef1ea81d45444b207b3cfb915b0a19da87e046b5454a96472a87",
+      "url": "https://terra-log.org/images/chapters/main_10.webp",
+      "page": "https://terra-log.org/ja/chapters/main_10"
+    },
+    "main:main_11": {
+      "file": "43ceb32168d32f457132.webp",
+      "source": "terra-log",
+      "sourceHash": "6bb33ebb40dc7d2637261def2c9dc2806c94b2f4716221459de7f75f5eea7773",
+      "url": "https://terra-log.org/images/chapters/main_11.webp",
+      "page": "https://terra-log.org/ja/chapters/main_11"
+    },
+    "main:main_12": {
+      "file": "bef80b6693d6677a85ff.webp",
+      "source": "terra-log",
+      "sourceHash": "6afc8b0c12aa9e55cb6d4824044d645eadb6192d4706f0c1736000dfe9d6d563",
+      "url": "https://terra-log.org/images/chapters/main_12.webp",
+      "page": "https://terra-log.org/ja/chapters/main_12"
+    },
+    "main:main_13": {
+      "file": "cd342da917782109691e.webp",
+      "source": "terra-log",
+      "sourceHash": "e99d4c50fe9b16f01057996dbfa08f767efac7a019a1c7b60eb40e1e9c2819fb",
+      "url": "https://terra-log.org/images/chapters/main_13.webp",
+      "page": "https://terra-log.org/ja/chapters/main_13"
+    },
+    "main:main_14": {
+      "file": "5e7bb869cd092db03a1a.webp",
+      "source": "terra-log",
+      "sourceHash": "68040bebb90f88a6e604dc2cd48ef3e1a5feb2dfe1bf6fc6cc94e909a32f8060",
+      "url": "https://terra-log.org/images/chapters/main_14.webp",
+      "page": "https://terra-log.org/ja/chapters/main_14"
+    },
+    "main:main_15": {
+      "file": "9af712fff801030aa5e6.webp",
+      "source": "terra-log",
+      "sourceHash": "a75914c939982cd3759852ea28d6983aab643b1740e95e6202ea2d9a6367c549",
+      "url": "https://terra-log.org/images/chapters/main_15.webp",
+      "page": "https://terra-log.org/ja/chapters/main_15"
+    },
+    "main:main_16": {
+      "file": "a78803b02ce5045bfc52.webp",
+      "source": "terra-log",
+      "sourceHash": "b9ce4bdcfd441ddc2368e90c0876e50f484aacd8c411fe32b065e2a9e3913d87",
+      "url": "https://terra-log.org/images/chapters/main_16.webp",
+      "page": "https://terra-log.org/ja/chapters/main_16"
+    },
+    "main:main_17": {
+      "file": "f700dca154d839531886.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "5c780614bf405e1b1f478e8b08680776f49361e9fd889c1b71423941814098cf",
+      "url": "https://web.hycdn.cn/upload/image/20260424/0cc2900a526a3138e316a397be861746.jpg",
+      "page": "https://ak.hypergryph.com/news/3046"
+    },
+    "side:1stact": {
+      "file": "daf7d17b0a5543876a10.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "802844c269bf96aac9aeb99b9642ca6812f8d86f1f2e5b8b312a61089ae817a5",
+      "url": "https://web.hycdn.cn/arknights/official/upload/images/20190527/29a0ff663812fb2acb3dd4b9be9a286d.png",
+      "page": "https://ak.hypergryph.com/news/2019054881"
+    },
+    "side:act3d0": {
+      "file": "4ff2b75c299d4d7f4665.webp",
+      "source": "terra-log",
+      "sourceHash": "dfeafa68d760728fa24ae5434b83e965ae5e83118572d61567263fcf4599eb4d",
+      "url": "https://terra-log.org/images/chapters/act3d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act3d0"
+    },
+    "side:act5d0": {
+      "file": "b27bfc64348496b15302.webp",
+      "source": "terra-log",
+      "sourceHash": "a19fccd9014ad2593039e0b1ba86cecf749734a4653f4c729b1101eaaf92fbcb",
+      "url": "https://terra-log.org/images/chapters/act5d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act5d0"
+    },
+    "side:act9d0": {
+      "file": "4fb5a64c700cfe5923cc.webp",
+      "source": "terra-log",
+      "sourceHash": "547eb8ec74d702f34a656eb88bff82f897adefba2a13daceaae3183986fa092d",
+      "url": "https://terra-log.org/images/chapters/act9d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act9d0"
+    },
+    "side:act11d0": {
+      "file": "6a594f26a99563f2551a.webp",
+      "source": "terra-log",
+      "sourceHash": "61e965fdbc5ee976619d46d44dd081cdc20daae4b106b06bb528d70d4fee659e",
+      "url": "https://terra-log.org/images/chapters/act11d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act11d0"
+    },
+    "side:act12d0": {
+      "file": "4b5a09def31033981649.webp",
+      "source": "terra-log",
+      "sourceHash": "4950ee7f5bb903e9883535543649d766162cbb057d071bcef86298576e885e45",
+      "url": "https://terra-log.org/images/chapters/act12d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act12d0"
+    },
+    "side:act13d5": {
+      "file": "78399fbf72d5380c0fae.webp",
+      "source": "terra-log",
+      "sourceHash": "8832e9c58cbf4c4f819956b6d70da3016703cbaf5c0c3aa4909448ec3a64542a",
+      "url": "https://terra-log.org/images/chapters/act13d5.webp",
+      "page": "https://terra-log.org/ja/chapters/act13d5"
+    },
+    "side:act15d0": {
+      "file": "a7a4273d39120472d291.webp",
+      "source": "terra-log",
+      "sourceHash": "3622da6492eaa6d09a95e2e8637c8535040c84f13cd16dfc6fe2a11ef06278cd",
+      "url": "https://terra-log.org/images/chapters/act15d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act15d0"
+    },
+    "side:act16d5": {
+      "file": "c479c56032ec5376dd92.webp",
+      "source": "terra-log",
+      "sourceHash": "cce8dc576caa9a8ef698eb5f515c73804b1be9494b843e5daf32fbec009840df",
+      "url": "https://terra-log.org/images/chapters/act16d5.webp",
+      "page": "https://terra-log.org/ja/chapters/act16d5"
+    },
+    "side:act17d0": {
+      "file": "29d2fa758b4739602951.webp",
+      "source": "terra-log",
+      "sourceHash": "c28b5a4001769dc7d593e1085d87a147c0250aa2638880b269eefaac603fb248",
+      "url": "https://terra-log.org/images/chapters/act17d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act17d0"
+    },
+    "side:act18d0": {
+      "file": "0bb7de7751d6e25c7d3a.webp",
+      "source": "terra-log",
+      "sourceHash": "a18e472accfddc5b1d512f80a8b43f7dd974a2b46f183da08825fe9900d0a817",
+      "url": "https://terra-log.org/images/chapters/act18d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act18d0"
+    },
+    "side:act18d3": {
+      "file": "fccc20e3a720a4628f00.webp",
+      "source": "terra-log",
+      "sourceHash": "980cb87d9613ef27b55e9105959d1e90210be89f4131a047c30a216864c8b6d1",
+      "url": "https://terra-log.org/images/chapters/act18d3.webp",
+      "page": "https://terra-log.org/ja/chapters/act18d3"
+    },
+    "side:act12side": {
+      "file": "3014bf72e2121cf7ba52.webp",
+      "source": "terra-log",
+      "sourceHash": "75f7615a75207bf155fc4a46e52af4cff621c6e135ccb9035f738fc8e0617ec0",
+      "url": "https://terra-log.org/images/chapters/act12side.webp",
+      "page": "https://terra-log.org/ja/chapters/act12side"
+    },
+    "side:act13side": {
+      "file": "b33a9acd24c5f53e8a33.webp",
+      "source": "terra-log",
+      "sourceHash": "50e7b072cca7206a42e07de44358c23f7ee9124b87df5718c0bd6fd055726207",
+      "url": "https://terra-log.org/images/chapters/act13side.webp",
+      "page": "https://terra-log.org/ja/chapters/act13side"
+    },
+    "side:act14side": {
+      "file": "58b3c581fc2b5cd7bfb8.webp",
+      "source": "terra-log",
+      "sourceHash": "60c7a00fbda6420b57705da1a0daee2a67d4caf70a613638a5c36a96d4c5b571",
+      "url": "https://terra-log.org/images/chapters/act14side.webp",
+      "page": "https://terra-log.org/ja/chapters/act14side"
+    },
+    "side:act15side": {
+      "file": "0d6d6cf7e933d6e01266.webp",
+      "source": "terra-log",
+      "sourceHash": "0f490f122a49877b01f2a7d38a751be2719eb02b8c0f5520484fea8021b90b56",
+      "url": "https://terra-log.org/images/chapters/act15side.webp",
+      "page": "https://terra-log.org/ja/chapters/act15side"
+    },
+    "side:act16side": {
+      "file": "f3b271b87101e8301d0c.webp",
+      "source": "terra-log",
+      "sourceHash": "a7f39dd1a1ab8d3a5d0053377ad3f354cef7e3efab7c135e61c913384446343f",
+      "url": "https://terra-log.org/images/chapters/act16side.webp",
+      "page": "https://terra-log.org/ja/chapters/act16side"
+    },
+    "side:act17side": {
+      "file": "989b2626e1894320d52d.webp",
+      "source": "terra-log",
+      "sourceHash": "c9fc5724df24caac31074c3d15082686a03f4ee8090c4f78f03b883dd205cec4",
+      "url": "https://terra-log.org/images/chapters/act17side.webp",
+      "page": "https://terra-log.org/ja/chapters/act17side"
+    },
+    "side:act18side": {
+      "file": "93952634b2b119ffcf37.webp",
+      "source": "terra-log",
+      "sourceHash": "899a2503c215ba9bf2d52fce3e60427919e565a7e08a7fc0da5d16d9821dec47",
+      "url": "https://terra-log.org/images/chapters/act18side.webp",
+      "page": "https://terra-log.org/ja/chapters/act18side"
+    },
+    "side:act19side": {
+      "file": "2c8e04627e6a996af253.webp",
+      "source": "terra-log",
+      "sourceHash": "d0294c5a15b812a963d39533491a645d34d59c6e5e6cf53f292d0aff8fc05975",
+      "url": "https://terra-log.org/images/chapters/act19side.webp",
+      "page": "https://terra-log.org/ja/chapters/act19side"
+    },
+    "side:act20side": {
+      "file": "977ce0ce183f565157c8.webp",
+      "source": "terra-log",
+      "sourceHash": "b4294dcc8e6f1702fa23abf5e37f5ba8483ee3bb169d32fb2e5ffae46f33f484",
+      "url": "https://terra-log.org/images/chapters/act20side.webp",
+      "page": "https://terra-log.org/ja/chapters/act20side"
+    },
+    "side:act21side": {
+      "file": "b2221a28ba54cafc654f.webp",
+      "source": "terra-log",
+      "sourceHash": "4722a226ea13bedc26190147859c88509267a486d4248cb7762ec81672fd8882",
+      "url": "https://terra-log.org/images/chapters/act21side.webp",
+      "page": "https://terra-log.org/ja/chapters/act21side"
+    },
+    "side:act22side": {
+      "file": "924398fcfd01e81f85b6.webp",
+      "source": "terra-log",
+      "sourceHash": "c8f8155c6f3199bb97009869c08fb29fe714a0f120bf40a04a5996eea00547d3",
+      "url": "https://terra-log.org/images/chapters/act22side.webp",
+      "page": "https://terra-log.org/ja/chapters/act22side"
+    },
+    "side:act23side": {
+      "file": "649ee6b995a131e7b05a.webp",
+      "source": "terra-log",
+      "sourceHash": "ffada9b57763eca5aedfe09bbfa5a856ae19b7ca2c0ef7d1337508b4260f2ff6",
+      "url": "https://terra-log.org/images/chapters/act23side.webp",
+      "page": "https://terra-log.org/ja/chapters/act23side"
+    },
+    "side:act24side": {
+      "file": "67e03345a13c277afccd.webp",
+      "source": "terra-log",
+      "sourceHash": "8d1e33a500e2b064cec238e1a4864fdd6f4681c15ff694f557c38c7620bcf26d",
+      "url": "https://terra-log.org/images/chapters/act24side.webp",
+      "page": "https://terra-log.org/ja/chapters/act24side"
+    },
+    "side:act25side": {
+      "file": "123199fdfb0e06cc2085.webp",
+      "source": "terra-log",
+      "sourceHash": "e3555f2003ff429eaa4e3690205d7095e5672be1b9e28ae4b6c0ac92ad4ff97a",
+      "url": "https://terra-log.org/images/chapters/act25side.webp",
+      "page": "https://terra-log.org/ja/chapters/act25side"
+    },
+    "side:act26side": {
+      "file": "8ab1c640ff1545471344.webp",
+      "source": "terra-log",
+      "sourceHash": "5fea3f4641b2197efb4d9826dc742f93612b0157e6f7901821acd3941d0f1733",
+      "url": "https://terra-log.org/images/chapters/act26side.webp",
+      "page": "https://terra-log.org/ja/chapters/act26side"
+    },
+    "side:act27side": {
+      "file": "8984b2f1a56c2cca3cdd.webp",
+      "source": "terra-log",
+      "sourceHash": "070bce347c1a13ac311c91d1770b56e1bcd026527702d0b9ee4c5502181e5922",
+      "url": "https://terra-log.org/images/chapters/act27side.webp",
+      "page": "https://terra-log.org/ja/chapters/act27side"
+    },
+    "side:act28side": {
+      "file": "b9821a735841903e157e.webp",
+      "source": "terra-log",
+      "sourceHash": "f2c77ac7daa670091b5b5651b7f4ff8aa1deae4b756c65684a66d237db748d87",
+      "url": "https://terra-log.org/images/chapters/act28side.webp",
+      "page": "https://terra-log.org/ja/chapters/act28side"
+    },
+    "side:act29side": {
+      "file": "5174d0ffd9d08e53bd9c.webp",
+      "source": "terra-log",
+      "sourceHash": "e8a6d77ad461f68732d768981d17db2d750510b0108378bae4bf1468e400e9c7",
+      "url": "https://terra-log.org/images/chapters/act29side.webp",
+      "page": "https://terra-log.org/ja/chapters/act29side"
+    },
+    "side:act30side": {
+      "file": "71ed16998ffa66556bba.webp",
+      "source": "terra-log",
+      "sourceHash": "c3ce992c35e18f91260ae7c8e2c53ce16471a4ca684842376860b111face6a2e",
+      "url": "https://terra-log.org/images/chapters/act30side.webp",
+      "page": "https://terra-log.org/ja/chapters/act30side"
+    },
+    "side:act31side": {
+      "file": "9599aa92d6dbf2efdf54.webp",
+      "source": "terra-log",
+      "sourceHash": "6a012e06ba32cfeddd624bf27e6a7242dc5f028dff80a88321c6fd30e54ca3c6",
+      "url": "https://terra-log.org/images/chapters/act31side.webp",
+      "page": "https://terra-log.org/ja/chapters/act31side"
+    },
+    "side:act32side": {
+      "file": "f950bc5dc6e3c77187ef.webp",
+      "source": "terra-log",
+      "sourceHash": "882fd0b85e0f00b7de2385b0adaa2dc77fe2c3e041cf9f6fed0e47c6186d9e3d",
+      "url": "https://terra-log.org/images/chapters/act32side.webp",
+      "page": "https://terra-log.org/ja/chapters/act32side"
+    },
+    "side:act33side": {
+      "file": "ba0edddf945e14c2929a.webp",
+      "source": "terra-log",
+      "sourceHash": "2ba1ff69e12cdf79bf6c79f8000347fb7b0d30ba725595a97864fb86f430efff",
+      "url": "https://terra-log.org/images/chapters/act33side.webp",
+      "page": "https://terra-log.org/ja/chapters/act33side"
+    },
+    "side:act34side": {
+      "file": "853c0750064e828a9dfe.webp",
+      "source": "terra-log",
+      "sourceHash": "368e25abbdb7ea4fb66f644a0cfc92f4d3f1978ccedbeacb65f6f248d0069ebd",
+      "url": "https://terra-log.org/images/chapters/act34side.webp",
+      "page": "https://terra-log.org/ja/chapters/act34side"
+    },
+    "side:act35side": {
+      "file": "a04050f53f2e88040e8c.webp",
+      "source": "terra-log",
+      "sourceHash": "33157b0be9021bec642cf3d9e82bae980f82e8d6dab69aba522119ff3fbb7a1c",
+      "url": "https://terra-log.org/images/chapters/act35side.webp",
+      "page": "https://terra-log.org/ja/chapters/act35side"
+    },
+    "side:act36side": {
+      "file": "2ddd1d58f2fcf4325fa9.webp",
+      "source": "terra-log",
+      "sourceHash": "462701cb432eede89a6e9c496fed8f88d34a7e8636614aff8c40f9cbff59f534",
+      "url": "https://terra-log.org/images/chapters/act36side.webp",
+      "page": "https://terra-log.org/ja/chapters/act36side"
+    },
+    "side:act37side": {
+      "file": "3d3bddb870971af3f04a.webp",
+      "source": "terra-log",
+      "sourceHash": "e385092b787c28c69d5c4f754d7731763b89246692d8d6908e3f2e6dfc4a4920",
+      "url": "https://terra-log.org/images/chapters/act37side.webp",
+      "page": "https://terra-log.org/ja/chapters/act37side"
+    },
+    "side:act38side": {
+      "file": "3b4b208ac32ee2c201c8.webp",
+      "source": "terra-log",
+      "sourceHash": "a5531fbfb1cbfda07d38ff921079f4840526711a595f02af9162a2886c712bc7",
+      "url": "https://terra-log.org/images/chapters/act38side.webp",
+      "page": "https://terra-log.org/ja/chapters/act38side"
+    },
+    "side:act39side": {
+      "file": "f1cadecd76613d49be0f.webp",
+      "source": "terra-log",
+      "sourceHash": "4ed8889a66af58af3ea790c76d20f21f418cb89703c92a4a6962174fdd8fb938",
+      "url": "https://terra-log.org/images/chapters/act39side.webp",
+      "page": "https://terra-log.org/ja/chapters/act39side"
+    },
+    "side:act40side": {
+      "file": "56e0ab000a32e762572b.webp",
+      "source": "terra-log",
+      "sourceHash": "438d00ffe355169dbd93da4ed3c5fbba157b8edc2f6d41fe82f5e6307647586d",
+      "url": "https://terra-log.org/images/chapters/act40side.webp",
+      "page": "https://terra-log.org/ja/chapters/act40side"
+    },
+    "side:act41side": {
+      "file": "55642c73c6cb23deddd8.webp",
+      "source": "terra-log",
+      "sourceHash": "e7d4b55a6d96030905d979ced92fd933ccaab093e2d3a9ffb909cd4fc1a08569",
+      "url": "https://terra-log.org/images/chapters/act41side.webp",
+      "page": "https://terra-log.org/ja/chapters/act41side"
+    },
+    "side:act42side": {
+      "file": "ff4dfe3b4cded73b855c.webp",
+      "source": "terra-log",
+      "sourceHash": "d83983d0ecc4cff6f8699fbe67ddb532b900790bd4344ec2568632bdaf110e34",
+      "url": "https://terra-log.org/images/chapters/act42side.webp",
+      "page": "https://terra-log.org/ja/chapters/act42side"
+    },
+    "side:act43side": {
+      "file": "dc19e09a28d7ed019250.webp",
+      "source": "terra-log",
+      "sourceHash": "8b0a5e2268ff7a199c88ccf11ab4ddd5b12fdde2a0092cd905b40d7dc5189c3c",
+      "url": "https://terra-log.org/images/chapters/act43side.webp",
+      "page": "https://terra-log.org/ja/chapters/act43side"
+    },
+    "side:act44side": {
+      "file": "eae152c672680cd3d144.webp",
+      "source": "terra-log",
+      "sourceHash": "8950c9f884593fc2767962e0a8991854f3c4d3a01d859f2a1a09e984c7c94fcf",
+      "url": "https://terra-log.org/images/chapters/act44side.webp",
+      "page": "https://terra-log.org/ja/chapters/act44side"
+    },
+    "side:act45side": {
+      "file": "5895588635c383f5928b.webp",
+      "source": "terra-log",
+      "sourceHash": "cf4e0615b3fe31205ca5c43c75920fc017e5f0fa3dd60e940c4247966b3d7669",
+      "url": "https://terra-log.org/images/chapters/act45side.webp",
+      "page": "https://terra-log.org/ja/chapters/act45side"
+    },
+    "side:act46side": {
+      "file": "dc72a99d7ee8da2272dd.webp",
+      "source": "terra-log",
+      "sourceHash": "43ef1381348ffbc1d00bf78754dd141850e3fad0bc0adf1c966f550838faa94c",
+      "url": "https://terra-log.org/images/chapters/act46side.webp",
+      "page": "https://terra-log.org/ja/chapters/act46side"
+    },
+    "side:act47side": {
+      "file": "10db4fa3dfa4695ffd5f.webp",
+      "source": "terra-log",
+      "sourceHash": "5d0c811af91c0b981c7fe24f9bb5e526e17a4bf8bfebd307317de4ca40120ef6",
+      "url": "https://terra-log.org/images/chapters/act47side.webp",
+      "page": "https://terra-log.org/ja/chapters/act47side"
+    },
+    "side:act48side": {
+      "file": "f6052f0bf2215e310f3e.webp",
+      "source": "terra-log",
+      "sourceHash": "ce1f73258f82ed54776f1a7e2de1c50a867616493cfd8afd94c706de199035ea",
+      "url": "https://terra-log.org/images/chapters/act48side.webp",
+      "page": "https://terra-log.org/ja/chapters/act48side"
+    },
+    "side:act49side": {
+      "file": "d921134164adb1e63e73.webp",
+      "source": "terra-log",
+      "sourceHash": "daf5c2722ab1cc42a8b2f3123cb3fedfb3906c71a4e1cf694276037725136bc3",
+      "url": "https://terra-log.org/images/chapters/act49side.webp",
+      "page": "https://terra-log.org/ja/chapters/act49side"
+    },
+    "side:act50side": {
+      "file": "fafd4fef56b4f3203566.webp",
+      "source": "terra-log",
+      "sourceHash": "8a3c652f8989a23389bb617eb2b039e25ba618918fb5513eba1f2911dbf89cb0",
+      "url": "https://terra-log.org/images/chapters/act50side.webp",
+      "page": "https://terra-log.org/ja/chapters/act50side"
+    },
+    "side:act51side": {
+      "file": "a9ab7237dea15e2d21f5.webp",
+      "source": "terra-log",
+      "sourceHash": "95da44613d0118c1cfaea216f8263f17b654df2944e1301a45dcbaaf43846314",
+      "url": "https://terra-log.org/images/chapters/act51side.webp",
+      "page": "https://terra-log.org/ja/chapters/act51side"
+    },
+    "side:act53side": {
+      "file": "dc15a4776b8cd86acc39.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "461001915ae35f0ec823bfd894f610d4f0a39a697356b1e79e12f335025eeecd",
+      "url": "https://web.hycdn.cn/upload/image/20260724/1e8b24d5d0d9f2423b7429ccdd71d503.jpg",
+      "page": "https://ak.hypergryph.com/news/8571"
+    },
+    "side:act54side": {
+      "file": "fd87623afac4ce18b40b.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "0c3beda5ba348163402f33767cf4f871cea0d116c8b675e8c1099dddeddea731",
+      "url": "https://web.hycdn.cn/upload/image/20260828/eb03f1083fa59e528da66b2d0c50b629.jpg",
+      "page": "https://ak.hypergryph.com/news/9681"
+    },
+    "side:act52side": {
+      "file": "7e074f89f4ce73ff1e20.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "5470cceccb438b0099693249fa6c077733feb41941a0414e86b7751f1b3c7272",
+      "url": "https://web.hycdn.cn/upload/image/20260929/77e4be6e8952f9027dd611befc59111a.jpg",
+      "page": "https://ak.hypergryph.com/news/5101.html"
+    },
+    "side:act55side": {
+      "file": "b0a29a7bacaf7ace5f09.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "b67d90e254690dbf73fd10f26f20a0e2d761972babafcbc7b4b925e0bef055c4",
+      "url": "https://web.hycdn.cn/upload/image/20261027/5254c742beaed7e402455815718d4880.JPG",
+      "page": "https://ak.hypergryph.com/news/0787"
+    },
+    "side:act56side": {
+      "file": "9ce6ae25c6f15f3af674.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "bc66b560de698196f11968babfaad6bbbeae8bcb33ee4950ab5676b3e831e70c",
+      "url": "https://web.hycdn.cn/upload/image/20261124/e3ac996f5b97d10fd30a491c273e83d5.jpg",
+      "page": "https://ak.hypergryph.com/news/4913.html"
+    },
+    "vignette:act4d0": {
+      "file": "b99f31c168a5487db15a.webp",
+      "source": "terra-log",
+      "sourceHash": "a6046e605eed38760cc7f4f55ddbcaf587589e37154009c54f36908e355cbab1",
+      "url": "https://terra-log.org/images/chapters/act4d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act4d0"
+    },
+    "vignette:act6d5": {
+      "file": "b7582b913e8a2fc0c88e.webp",
+      "source": "terra-log",
+      "sourceHash": "be61298df62e2656211a60bba0d8f8fbfb3c0861cf977591c20d43a73a52386b",
+      "url": "https://terra-log.org/images/chapters/act6d5.webp",
+      "page": "https://terra-log.org/ja/chapters/act6d5"
+    },
+    "vignette:act7d5": {
+      "file": "81ffbb6319c004d8c51a.webp",
+      "source": "terra-log",
+      "sourceHash": "26a2378a4a4ea3d32790c265e3570ae4bd7cf52b26b25d80ff4fa3dd0e04747a",
+      "url": "https://terra-log.org/images/chapters/act7d5.webp",
+      "page": "https://terra-log.org/ja/chapters/act7d5"
+    },
+    "vignette:act10d5": {
+      "file": "aad0cf8346024098a0db.webp",
+      "source": "terra-log",
+      "sourceHash": "4b1bf73836b995fe29ade0fbeca730aa582ef8a1ad85fb7ba17b3bc0ceff3a36",
+      "url": "https://terra-log.org/images/chapters/act10d5.webp",
+      "page": "https://terra-log.org/ja/chapters/act10d5"
+    },
+    "vignette:act13d0": {
+      "file": "3313ed593ef91b3052f2.webp",
+      "source": "terra-log",
+      "sourceHash": "0e1d6af804ebe0ec35c3bedc3a61f55cdd921dc0a49dd4149e34a5a03ceab92a",
+      "url": "https://terra-log.org/images/chapters/act13d0.webp",
+      "page": "https://terra-log.org/ja/chapters/act13d0"
+    },
+    "vignette:act15d5": {
+      "file": "ec4f0de81a2605b0c258.webp",
+      "source": "terra-log",
+      "sourceHash": "0b9cad0afa3261313a2c6b8d63ad42bfb21278d5e514968479b328bd28368516",
+      "url": "https://terra-log.org/images/chapters/act15d5.webp",
+      "page": "https://terra-log.org/ja/chapters/act15d5"
+    },
+    "vignette:act7mini": {
+      "file": "f2f4d679f1daee9b3d1d.webp",
+      "source": "terra-log",
+      "sourceHash": "017aa1cff717837f4eef93ac6570cc8eb3d6ea379faa5a0160f9f3ffeb1ba488",
+      "url": "https://terra-log.org/images/chapters/act7mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act7mini"
+    },
+    "vignette:act8mini": {
+      "file": "fef29e2d4ab4b64a61e8.webp",
+      "source": "terra-log",
+      "sourceHash": "760ead3ea69612f0eab621bd6861feaef4ecdc4c314187bf3eeb8fdeb46c833a",
+      "url": "https://terra-log.org/images/chapters/act8mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act8mini"
+    },
+    "vignette:act9mini": {
+      "file": "384dd597d685f560ba90.webp",
+      "source": "terra-log",
+      "sourceHash": "db85eae6a3791d224a4599628b52761bf1925dcb197bb3b733b7670d11e8ddd8",
+      "url": "https://terra-log.org/images/chapters/act9mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act9mini"
+    },
+    "vignette:act10mini": {
+      "file": "9242719efffd86531b68.webp",
+      "source": "terra-log",
+      "sourceHash": "c548d018251c5d55c2d3ad1af952e67db4ccb9ec08d19e300486c4268e7b8275",
+      "url": "https://terra-log.org/images/chapters/act10mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act10mini"
+    },
+    "vignette:act11mini": {
+      "file": "82c951aa40c7eb876559.webp",
+      "source": "terra-log",
+      "sourceHash": "933c2a9c87fcdafe8b043e516f98b5faf62a2659630935ab458fbd3f82c0fa3a",
+      "url": "https://terra-log.org/images/chapters/act11mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act11mini"
+    },
+    "vignette:act12mini": {
+      "file": "ae008202e3f4a6168df1.webp",
+      "source": "terra-log",
+      "sourceHash": "18204b00700147de3bbcf88951e9ad19bd8c569b09d495362bc8cbdd436c5ba6",
+      "url": "https://terra-log.org/images/chapters/act12mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act12mini"
+    },
+    "vignette:act13mini": {
+      "file": "aa691b2b82a687db7de8.webp",
+      "source": "terra-log",
+      "sourceHash": "26a2dc6aebbe2e2ebc8a72ad005513d6b7c0764c8b386e73ee6ec3af9fab2869",
+      "url": "https://terra-log.org/images/chapters/act13mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act13mini"
+    },
+    "vignette:act14mini": {
+      "file": "75afaf42dfaa399f1328.webp",
+      "source": "terra-log",
+      "sourceHash": "e2eb8840d7ba7836e3a0b2dda1c127ec2fb2991232faa9802d8a742e0277873b",
+      "url": "https://terra-log.org/images/chapters/act14mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act14mini"
+    },
+    "vignette:act15mini": {
+      "file": "5277ee9568e52eca1cde.webp",
+      "source": "terra-log",
+      "sourceHash": "48e10eb59099d27f98b775c33212d4166b3a9098f2b5ad1b5570a93bc0b6d393",
+      "url": "https://terra-log.org/images/chapters/act15mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act15mini"
+    },
+    "vignette:act16mini": {
+      "file": "4ee175c28233d4c55bc6.webp",
+      "source": "terra-log",
+      "sourceHash": "60da4fb294f53d240edb2cbaf668019d2af675a2d844528f3dd1c660b84e728b",
+      "url": "https://terra-log.org/images/chapters/act16mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act16mini"
+    },
+    "vignette:act17mini": {
+      "file": "d335b6af38c1d0850b21.webp",
+      "source": "terra-log",
+      "sourceHash": "ad7e054960a54b7fbee10c5b4cf33e32fa26eec535a5903b136045381e0dcce0",
+      "url": "https://terra-log.org/images/chapters/act17mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act17mini"
+    },
+    "vignette:act18mini": {
+      "file": "0fc11443f4b53a83dd89.webp",
+      "source": "terra-log",
+      "sourceHash": "40d93a383a424908eac685016aab1552074be9e95f69bdbc929050bda85189a9",
+      "url": "https://terra-log.org/images/chapters/act18mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act18mini"
+    },
+    "vignette:act19mini": {
+      "file": "26cc5df84bd2105c93d2.webp",
+      "source": "terra-log",
+      "sourceHash": "1dc50db25d67be577623980bf1644d4f868f23683fa3167834e7f391a1bba210",
+      "url": "https://terra-log.org/images/chapters/act19mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act19mini"
+    },
+    "vignette:act20mini": {
+      "file": "a5133a0525dca20ee3b3.webp",
+      "source": "terra-log",
+      "sourceHash": "af66c0ced21959d6893568b79ce0ef668ede3c27dc8a415bf01e3e2e292c4787",
+      "url": "https://terra-log.org/images/chapters/act20mini.webp",
+      "page": "https://terra-log.org/ja/chapters/act20mini"
+    },
+    "vignette:act21mini": {
+      "file": "efd785084194f1a1187b.webp",
+      "source": "hypergryph-cn",
+      "sourceHash": "655590d90c922cec1477a4ea80cadb8a62a10853cc3cc03febc03b19b25fb724",
+      "url": "https://web.hycdn.cn/upload/image/20260702/409801207bc9ffeca7b0240b7cbe82ef.png",
+      "page": "https://ak.hypergryph.com/news/9686"
+    }
+  }
+}
