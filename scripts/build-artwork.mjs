@@ -4,6 +4,7 @@ import { mkdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { atomicWrite, root } from './sources.mjs';
 import { chapterArtwork, readCatalog } from './pages-catalog.mjs';
+import { completeWebp } from './webp.mjs';
 
 const output = path.join(root, 'public/catalog/artwork');
 const manifestPath = path.join(output, 'index.json');
@@ -66,9 +67,9 @@ function thumbnail(bytes) {
     ffmpeg.stdin.on('error', () => {}); // The subprocess supplies the meaningful error below.
     ffmpeg.on('error', reject);
     ffmpeg.on('close', status => {
-      const image = Buffer.concat(result);
-      if (status === 0 && image.toString('ascii', 8, 12) === 'WEBP') resolve(image);
-      else reject(new Error(Buffer.concat(errors).toString().trim() || 'FFmpeg did not return a WebP image'));
+      const image = status === 0 ? completeWebp(Buffer.concat(result)) : null;
+      if (image) resolve(image);
+      else reject(new Error(Buffer.concat(errors).toString().trim() || 'FFmpeg did not return a complete WebP image'));
     });
     ffmpeg.stdin.end(bytes);
   });
@@ -81,7 +82,12 @@ async function prepare(entry, previous) {
     try {
       const bytes = await readFile(path.join(output, previous.file));
       if (hash(bytes).slice(0, 20) + '.webp' === previous.file) {
-        return { file: previous.file, source: cachedSource.source, sourceHash: previous.sourceHash, url: cachedSource.url, page: cachedSource.page };
+        const image = completeWebp(bytes);
+        if (image) {
+          const file = image === bytes ? previous.file : hash(image).slice(0, 20) + '.webp';
+          if (file !== previous.file) await atomicWrite(path.join(output, file), image);
+          return { file, source: cachedSource.source, sourceHash: previous.sourceHash, url: cachedSource.url, page: cachedSource.page };
+        }
       }
     } catch (error) {
       if (error.code !== 'ENOENT') throw error;

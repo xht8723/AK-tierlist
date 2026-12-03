@@ -6,7 +6,8 @@ export const storyImage = (story: Story, useTitleCard = false) =>
   new URL(story.cover && !useTitleCard ? 'artwork/' + story.cover : story.image, catalogURL).href;
 
 async function getJSON<T>(file: string, signal: AbortSignal): Promise<T> {
-  const response = await fetch(new URL(file, catalogURL), { signal });
+  const cache = file.endsWith('index.json') ? 'no-cache' : 'default';
+  const response = await fetch(new URL(file, catalogURL), { cache, signal });
   if (!response.ok) throw new Error('Catalog request returned ' + response.status);
   return response.json() as Promise<T>;
 }

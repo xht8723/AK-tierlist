@@ -200,7 +200,25 @@ h1, h2, h3, p { margin: 0; }
   border-color: #ffda81;
   box-shadow: 0 0 0 1px #ffd063d0, 0 0 8px 2px #ffbf4299, 0 0 18px 2px #ffa33b73;
 }
-.card-visual { display: block; position: relative; flex: 1; min-height: 0; overflow: hidden; border-radius: 6px 6px 0 0; background: #1b282d; }
+.card-visual {
+  display: block;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 6px 6px 0 0;
+  background: #19252a;
+}
+.story-card:not([data-cover]) .card-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, #19252a 36%, transparent 88%),
+    repeating-linear-gradient(133deg, transparent 0 19px, var(--category-color) 19px 20px, transparent 20px 35px),
+    repeating-linear-gradient(47deg, transparent 0 24px, var(--category-color) 24px 25px, transparent 25px 47px);
+  opacity: .32;
+  pointer-events: none;
+}
 .card-art {
   position: absolute;
   inset: 0;

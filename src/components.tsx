@@ -45,9 +45,8 @@ export function StoryCard({ story, parent, category, showDates, markedNew, dropP
     aria-label={markedNew ? label + ' · ' + t.newMark : label}
     aria-haspopup="dialog" onDragStart={event => event.preventDefault()}>
     <span className="card-visual">
-      <img className="card-art" src={storyImage(story, !hasCover)} alt="" loading="lazy" decoding="async"
-        width={hasCover ? undefined : 300} height={hasCover ? undefined : 180} draggable={false}
-        onError={hasCover ? () => setFailedCover(story.cover) : undefined}/>
+      {hasCover && <img key={story.cover} className="card-art" src={storyImage(story)} alt="" loading="lazy" decoding="async"
+        draggable={false} onError={() => setFailedCover(story.cover)}/>}
       <span className="card-category">{category.title[locale]}</span>
       <span className="card-drag-area" data-touch-drag aria-hidden="true"/>
     </span>
