@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
-      contents: read
+      contents: write
       pages: write
       id-token: write
     environment:
@@ -43,15 +43,14 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Restore previously published catalog and covers
+      - name: Restore previous catalog and deployment state
         uses: actions/cache/restore@v5
         with:
           path: |
             .catalog-cache/pages/catalog.json
             .catalog-cache/pages/deployed.sha256
-            public/catalog/artwork
-          key: ${{ runner.os }}-pages-data-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: ${{ runner.os }}-pages-data-v1-
+          key: ${{ runner.os }}-pages-state-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ runner.os }}-pages-state-v2-
 
       - name: Install build dependencies
         run: pnpm install --frozen-lockfile
@@ -76,6 +75,20 @@ jobs:
           node scripts/prepare-pages.mjs
           pnpm test
           pnpm build
+
+      - name: Commit cover artwork to the repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- public/catalog/artwork
+          if git diff --cached --quiet -- public/catalog/artwork; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Update story cover artwork' -- public/catalog/artwork
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+            push origin "HEAD:${GITHUB_REF}"
 
       - name: Check for changes since the last deployment
         id: changes
@@ -105,11 +118,10 @@ jobs:
           mv .catalog-cache/pages/candidate.json .catalog-cache/pages/catalog.json
           mv .catalog-cache/pages/candidate.sha256 .catalog-cache/pages/deployed.sha256
 
-      - name: Cache the catalog and covers for the next update
+      - name: Cache catalog and deployment state for the next update
         uses: actions/cache/save@v5
         with:
           path: |
             .catalog-cache/pages/catalog.json
             .catalog-cache/pages/deployed.sha256
-            public/catalog/artwork
-          key: ${{ runner.os }}-pages-data-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: ${{ runner.os }}-pages-state-v2-${{ github.run_id }}-${{ github.run_attempt }}

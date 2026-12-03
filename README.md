@@ -27,7 +27,7 @@ Use `pnpm test` to verify the board model and file format. Use `pnpm build` to c
 
 ## GitHub Pages and daily updates
 
-The [Pages workflow](.github/workflows/pages.yml) builds on changes to the default branch and runs every day at 00:19 UTC (08:19 China time). It checks out the latest CN catalog, refreshes English titles when available, fetches cover artwork, and deploys the static files together. The **Run workflow** button on the Actions tab also starts a refresh.
+The [Pages workflow](.github/workflows/pages.yml) builds on changes to the default branch and runs every day at 00:19 UTC (08:19 China time). It checks out the latest CN catalog, refreshes English titles when available, and fetches cover artwork. After the build and tests pass, it commits artwork changes to the default branch and deploys the static files in the same run. The **Run workflow** button on the Actions tab also starts a refresh.
 
 For a new copy of the repository, select **GitHub Actions** under **Settings → Pages → Source**. The deployment log reports the final Pages URL. The site uses relative asset paths, so the editor, thumbnails, and JPG export work from the repository subpath. [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
@@ -52,9 +52,9 @@ Cards use an optimized local cover when one is available. Generated title cards 
 
 The [artwork source catalog](data/artwork-sources.json) maps all 96 default stories to existing online images by stable story ID. It includes 88 preferred Terra Log chapter covers, eight preferred Hypergryph CN banners, and verified alternate links for 83 stories. Each image entry records the source page, direct image URL, format, dimensions, size, and checksum. [Terra Log cover index](https://terra-log.org/) · [Hypergryph CN release notice example](https://ak.hypergryph.com/news/4913.html) · [Arkpedia poster archive](https://github.com/arkpedia/arkpedia-image-assets)
 
-Run `pnpm artwork` to prepare the covers for local preview. This step uses Node.js and FFmpeg on PATH, verifies each original against its cataloged checksum, and saves a proportional WebP up to 720 pixels per side. The editor and JPG export fit the covers to each card at render time. Images that are already prepared are reused. Refresh the dev page to see new covers. Run `pnpm build` again when using the production preview.
+Local checkouts include the prepared covers. Run `pnpm artwork` to refresh the curated covers locally with Node.js and FFmpeg on PATH. The command verifies each download against its cataloged checksum and saves a proportional WebP up to 720 pixels per side. The editor and JPG export fit the covers to each card at render time. Valid prepared images are reused. Refresh the dev page to see new covers. Run `pnpm build` again when using the production preview.
 
-The generated folder `public/catalog/artwork/` is ignored in Git. Pages packages the optimized WebPs with the editor. The artwork manifest records the source page, URL, and checksum for each prepared cover. Public redistribution and use in shared JPGs remain unverified. For a source correction, add a verified entry in `data/artwork-sources.json`. Arkpedia provides alternate banners where an exact title match is available.
+The WebPs and their manifest are tracked in `public/catalog/artwork/`. Pages packages them with the editor. The manifest records the source page, URL, and checksum for each prepared cover. Public redistribution and use in shared JPGs remain unverified. For a source correction, add a verified entry in `data/artwork-sources.json`. Arkpedia provides alternate banners where an exact title match is available.
 
 ## What the importer catalogs
 

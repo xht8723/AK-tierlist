@@ -4,6 +4,5 @@
 /After星星不愿入睡.json
 /.catalog-cache/
 /public/catalog/**/*.tmp
-/public/catalog/artwork/
 /node_modules/
 /dist/
