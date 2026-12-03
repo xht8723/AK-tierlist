@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" width="300" height="180">
+<title>棘刺</title><rect width="300" height="180" fill="#19252a"/>
+<path d="M0 0h7v180H0z" fill="#84b7de"/><path d="M124 104 L160 93 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M145 104 L181 79 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M166 104 L202 31 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M187 104 L223 16 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M208 104 L244 42 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M229 104 L265 65 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M250 104 L286 26 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/><path d="M271 104 L307 48 l29 17 15 39" fill="none" stroke="#84b7de" opacity=".48"/>
+<text x="16" y="30" fill="#84b7de" font-family="sans-serif" font-size="13">模组故事</text>
+<rect x="7" y="101" width="293" height="79" fill="#101a1e"/>
+<text fill="#faf8ed" font-family="sans-serif" font-weight="600" font-size="18"><tspan x="16" y="126">棘刺</tspan></text>
+<text fill="#c1c9c8" font-family="sans-serif" font-size="12"><tspan x="16" y="148">Thorns</tspan></text></svg>

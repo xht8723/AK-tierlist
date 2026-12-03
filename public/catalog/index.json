@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Asia/Shanghai",
+  "sources": {
+    "cn": {
+      "repo": "Kengxxiao/ArknightsGameData",
+      "sha": "9a71210244df6a1db918b9637a43418c4727a5fd",
+      "locale": "zh_CN"
+    },
+    "en": {
+      "repo": "ArknightsAssets/ArknightsGamedata",
+      "sha": "b9521921316b3796a4c5a3ea62a41dcb91967b37",
+      "locale": "en"
+    }
+  },
+  "defaultCategories": [
+    "main",
+    "side",
+    "vignette"
+  ],
+  "artwork": "Project-generated title cards",
+  "categories": [
+    {
+      "id": "main",
+      "title": {
+        "zh": "主线",
+        "en": "Main chapters"
+      },
+      "file": "main-ae5be793aafbc25fc01e.json",
+      "collections": 18,
+      "children": 0
+    },
+    {
+      "id": "side",
+      "title": {
+        "zh": "支线",
+        "en": "Side stories"
+      },
+      "file": "side-06090d12e61fdcb3d127.json",
+      "collections": 57,
+      "children": 0
+    },
+    {
+      "id": "vignette",
+      "title": {
+        "zh": "故事集",
+        "en": "Vignettes"
+      },
+      "file": "vignette-9a1bc34ef54a8a91c9f2.json",
+      "collections": 21,
+      "children": 0
+    },
+    {
+      "id": "operator",
+      "title": {
+        "zh": "干员密录",
+        "en": "Operator Records"
+      },
+      "file": "operator-0f31c2c6cd1fc51092a7.json",
+      "collections": 341,
+      "children": 400
+    },
+    {
+      "id": "module",
+      "title": {
+        "zh": "模组故事",
+        "en": "Module stories"
+      },
+      "file": "module-b020573262373e2b4758.json",
+      "collections": 393,
+      "children": 515
+    },
+    {
+      "id": "integrated",
+      "title": {
+        "zh": "集成战略",
+        "en": "Integrated Strategies"
+      },
+      "file": "integrated-4e68a7e98c22f8e41dbe.json",
+      "collections": 7,
+      "children": 81
+    },
+    {
+      "id": "reclamation",
+      "title": {
+        "zh": "生息演算",
+        "en": "Reclamation Algorithm"
+      },
+      "file": "reclamation-4b533efee305a04a9f52.json",
+      "collections": 3,
+      "children": 73
+    },
+    {
+      "id": "archive",
+      "title": {
+        "zh": "活动档案",
+        "en": "Event archives"
+      },
+      "file": "archive-08863a8a598615cae02f.json",
+      "collections": 5,
+      "children": 97
+    },
+    {
+      "id": "special",
+      "title": {
+        "zh": "特别活动",
+        "en": "Special events"
+      },
+      "file": "special-d7cd498fc2b6bd8c1d59.json",
+      "collections": 3,
+      "children": 9
+    }
+  ],
+  "warnings": []
+}

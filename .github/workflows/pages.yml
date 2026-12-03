@@ -1,0 +1,115 @@
+name: Update and deploy Arknights tier list
+
+on:
+  push:
+  schedule:
+    - cron: '19 0 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  pages:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: '11'
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: pnpm
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Restore previously published catalog and covers
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            .catalog-cache/pages/catalog.json
+            .catalog-cache/pages/deployed.sha256
+            public/catalog/artwork
+          key: ${{ runner.os }}-pages-data-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ runner.os }}-pages-data-v1-
+
+      - name: Install build dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install FFmpeg if needed
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Refresh and verify the catalog
+        run: |
+          node scripts/build.mjs --pages
+          node scripts/verify.mjs
+
+      - name: Fetch and prepare cover artwork
+        run: node scripts/build-artwork.mjs --discover
+
+      - name: Build and test the site
+        run: |
+          node scripts/prepare-pages.mjs
+          pnpm test
+          pnpm build
+
+      - name: Check for changes since the last deployment
+        id: changes
+        run: |
+          signature=$(cd dist && find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -d ' ' -f 1)
+          printf '%s\n' "$signature" > .catalog-cache/pages/candidate.sha256
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]] && cmp -s .catalog-cache/pages/{candidate,deployed}.sha256; then
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
+            echo 'Built site is unchanged. The current deployment stays live.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Package static files
+        if: steps.changes.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        if: steps.changes.outputs.publish == 'true'
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Record the successful build
+        run: |
+          mv .catalog-cache/pages/candidate.json .catalog-cache/pages/catalog.json
+          mv .catalog-cache/pages/candidate.sha256 .catalog-cache/pages/deployed.sha256
+
+      - name: Cache the catalog and covers for the next update
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            .catalog-cache/pages/catalog.json
+            .catalog-cache/pages/deployed.sha256
+            public/catalog/artwork
+          key: ${{ runner.os }}-pages-data-v1-${{ github.run_id }}-${{ github.run_attempt }}
