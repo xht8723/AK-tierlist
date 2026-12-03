@@ -1,7 +1,9 @@
+import { execFile } from 'node:child_process';
 import { access, mkdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { promisify } from 'node:util';
 
 export const root = fileURLToPath(new URL('../', import.meta.url));
 export const cache = path.join(root, '.catalog-cache');
@@ -12,6 +14,7 @@ const sources = {
 const shared = ['story_review', 'activity', 'character', 'roguelike_topic', 'sandbox_perm',
   'story_review_meta', 'roguelike', 'sandbox', 'uniequip'];
 const tables = {cn: [...shared, 'zone', 'stage', 'story', 'handbook_info'], en: shared};
+const git = promisify(execFile);
 
 export async function atomicWrite(file, body) {
   const temp = file + '.' + randomUUID() + '.tmp';
@@ -29,6 +32,14 @@ function revisionHash(sha, source) {
   return sha;
 }
 
+async function branchRevision(repo, branch) {
+  const { stdout } = await git('git', ['-c', 'credential.helper=', 'ls-remote', '--exit-code',
+    `https://github.com/${repo}.git`, `refs/heads/${branch}`], {
+    env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }, timeout: 30000, windowsHide: true,
+  });
+  return stdout.split(/\s+/, 1)[0];
+}
+
 async function download(url) {
   const response = await fetch(url, { signal: AbortSignal.timeout(120000) });
   if (!response.ok) throw new Error(`${response.status} while fetching ${url}`);
@@ -40,8 +51,7 @@ export async function sync(pins, { allowMissingEnglish = false } = {}) {
   const revisions = {};
   for (const [lang, [repo, branch, locale]] of Object.entries(sources)) {
     try {
-      const sha = revisionHash(pins ? pins[lang]?.sha :
-        (await (await download(`https://api.github.com/repos/${repo}/commits/${branch}`)).json()).sha, repo);
+      const sha = revisionHash(pins ? pins[lang]?.sha : await branchRevision(repo, branch), repo);
       const dir = path.join(cache, sha);
       await mkdir(dir, { recursive: true });
       for (const table of tables[lang]) {

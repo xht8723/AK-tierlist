@@ -33,7 +33,7 @@ The workflow retains the previous English titles if the English source is unavai
 
 ## Build the catalog
 
-Use Node.js 24. The importer uses the built-in Node APIs.
+Use Node.js 24. The importer uses the built-in Node APIs and Git for the online revision lookups.
 
 ```sh
 node scripts/build.mjs
