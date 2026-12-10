@@ -19,6 +19,8 @@ jobs:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     permissions:
       contents: write
       pages: write
@@ -104,14 +106,24 @@ jobs:
 
       - name: Package static files
         if: steps.changes.outputs.publish == 'true'
+        id: package
         uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: dist
+
+      - name: Wait for Pages to see the uploaded artifact
+        if: steps.changes.outputs.publish == 'true'
+        uses: ./.github/actions/wait-for-pages-artifact
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
 
       - name: Deploy to GitHub Pages
         if: steps.changes.outputs.publish == 'true'
         id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
 
       - name: Record the successful build
         run: |

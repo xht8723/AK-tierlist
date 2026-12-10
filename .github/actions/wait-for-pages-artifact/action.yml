@@ -1,0 +1,5 @@
+name: Wait for the Pages artifact
+description: Check that the Actions artifact service lists this upload before Pages deploys it.
+runs:
+  using: node24
+  main: wait.mjs
