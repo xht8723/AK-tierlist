@@ -19,8 +19,6 @@ jobs:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-24.04
     timeout-minutes: 30
-    env:
-      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     permissions:
       contents: write
       pages: write
@@ -109,21 +107,41 @@ jobs:
         id: package
         uses: actions/upload-pages-artifact@v4
         with:
-          name: ${{ env.PAGES_ARTIFACT_NAME }}
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
-
-      - name: Wait for Pages to see the uploaded artifact
-        if: steps.changes.outputs.publish == 'true'
-        uses: ./.github/actions/wait-for-pages-artifact
-        env:
-          PAGES_ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
 
       - name: Deploy to GitHub Pages
         if: steps.changes.outputs.publish == 'true'
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/github-script@v8
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.package.outputs.artifact_id }}
         with:
-          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
+          script: |
+            const { createDeployment } = require('./scripts/deploy-pages.cjs');
+            const deployment = await createDeployment(github, context, core, process.env.PAGES_ARTIFACT_ID);
+            core.setOutput('deployment_id', deployment.id);
+            core.setOutput('page_url', deployment.page_url);
+
+      - name: Wait for Pages to finish publishing
+        if: steps.changes.outputs.publish == 'true'
+        uses: actions/github-script@v8
+        env:
+          PAGES_DEPLOYMENT_ID: ${{ steps.deploy.outputs.deployment_id }}
+        with:
+          script: |
+            const { waitForDeployment } = require('./scripts/deploy-pages.cjs');
+            await waitForDeployment(github, context.repo, process.env.PAGES_DEPLOYMENT_ID);
+
+      - name: Cancel an interrupted Pages deployment
+        if: cancelled() && steps.deploy.outputs.deployment_id != ''
+        uses: actions/github-script@v8
+        env:
+          PAGES_DEPLOYMENT_ID: ${{ steps.deploy.outputs.deployment_id }}
+        with:
+          script: |
+            await github.request('POST /repos/{owner}/{repo}/pages/deployments/{id}/cancel',
+              { ...context.repo, id: process.env.PAGES_DEPLOYMENT_ID });
 
       - name: Record the successful build
         run: |
